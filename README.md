@@ -1,7 +1,9 @@
 # MCVR
 
-Code for the paper *How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments,
-Frames, and Their Cost*. The dataset (corpus, queries, facts and labels) is on Hugging Face:
+[![arXiv](https://img.shields.io/badge/arXiv-2611.35666-b31b1b.svg)](https://arxiv.org/abs/2611.35666)
+
+Code for the paper [*How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments,
+Frames, and Their Cost*](https://arxiv.org/abs/2611.35666). The dataset (corpus, queries, facts and labels) is on Hugging Face:
 <https://anonymous-hf.com/a/1yr7dq5i07kv>.
 
 The repo holds scripts, prompts and configs only: no videos, labels or model outputs. Scripts read from `data/` and write to `results/`, both git-ignored, and every path
@@ -315,3 +317,17 @@ uv run --group dev pytest
 ```
 
 The tests are offline and use small fixtures; they need no data folder.
+
+## Citation
+
+```bibtex
+@misc{chung2026rerankmulticonstraintvideosearch,
+      title={How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments, Frames, and Their Cost},
+      author={Isaac Chung and Bolin Pan and Chen Liang and Nawal Singh and Anas Khan and Daniel Del Castillo Llano and Eran Nussinovitch},
+      year={2026},
+      eprint={2611.35666},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.35666},
+}
+```
